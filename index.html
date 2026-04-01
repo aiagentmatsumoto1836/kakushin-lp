@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAKUSHIN | 経営革新コンサルティング</title>
+  <meta name="description" content="KAKUSHINは、企業の経営課題を本質から解決するBtoBコンサルティングファームです。戦略立案から実行支援まで、貴社の変革を推進します。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <span class="logo-text">KAKUSHIN</span>
+        <span class="logo-sub">経営革新コンサルティング</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#pain" class="nav__link">課題</a></li>
+          <li><a href="#services" class="nav__link">サービス</a></li>
+          <li><a href="#results" class="nav__link">実績</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--header">無料相談を予約する</a>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__overlay"></div>
+        <div class="hero__grid"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Strategic Business Consulting</p>
+          <h1 class="hero__title">
+            経営の<em>本質</em>から、<br>
+            企業の<em>変革</em>を。
+          </h1>
+          <p class="hero__desc">
+            KAKUSHINは、中堅・大手企業の複雑な経営課題を<br class="pc-only">
+            戦略・組織・オペレーション三位一体のアプローチで解決します。
+          </p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary btn--lg">無料戦略相談を予約する</a>
+            <a href="#services" class="btn btn--ghost btn--lg">サービスを見る</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__num">200<small>社+</small></span>
+              <span class="stat__label">支援実績</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <span class="stat__num">98<small>%</small></span>
+              <span class="stat__label">顧客継続率</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <span class="stat__num">15<small>年</small></span>
+              <span class="stat__label">業界経験</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>SCROLL</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PAIN ===================== -->
+    <section class="pain section" id="pain">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Pain Points</p>
+          <h2 class="section-title">こんな経営課題、<br>抱えていませんか？</h2>
+          <p class="section-desc">多くの企業様から同様のご相談をいただいています。<br>課題の根本原因を特定し、持続可能な解決策を提供します。</p>
+        </div>
+        <div class="pain__grid">
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">戦略と現場が乖離している</h3>
+            <p class="pain-card__text">経営層が描いた戦略が現場に浸透せず、計画通りに実行されない状態が続いている。</p>
+          </div>
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M14 20h20M14 28h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">売上が頭打ちで成長が停滞</h3>
+            <p class="pain-card__text">既存事業の市場が成熟し、新たな収益源の創出や事業ポートフォリオの転換が急務になっている。</p>
+          </div>
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 8v8M24 32v8M8 24h8M32 24h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">組織の縦割りで意思決定が遅い</h3>
+            <p class="pain-card__text">部門間の連携不足や情報のサイロ化により、重要な意思決定に時間がかかり、競合に後れを取っている。</p>
+          </div>
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 38V18M20 38V10M28 38V24M36 38V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">DX推進が掛け声だけで終わる</h3>
+            <p class="pain-card__text">デジタル化に取り組んでいるが、ROIが見えず、現場の抵抗もあり思うように進んでいない。</p>
+          </div>
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="8" stroke="currentColor" stroke-width="2"/>
+                <circle cx="32" cy="30" r="8" stroke="currentColor" stroke-width="2"/>
+                <path d="M24 24l-3-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">優秀な人材の採用・定着が難しい</h3>
+            <p class="pain-card__text">採用コストが上昇する一方、入社後の早期離職が続き、組織の成長を支えるタレントが育たない。</p>
+          </div>
+          <div class="pain-card" data-animate>
+            <div class="pain-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 28l10-10 8 8 14-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M34 12h6v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="pain-card__title">コスト削減しても利益率が改善しない</h3>
+            <p class="pain-card__text">コスト削減施策を繰り返しているが、根本的な収益構造の改善につながらず、利益率が低迷している。</p>
+          </div>
+        </div>
+        <div class="pain__cta">
+          <p>上記のような課題を感じているなら、まずは無料相談にお気軽にお申し込みください。</p>
+          <a href="#contact" class="btn btn--primary">無料で課題を相談する</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services section section--dark" id="services">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <p class="section-label">Our Services</p>
+          <h2 class="section-title">三位一体のアプローチで<br>変革を実現します</h2>
+          <p class="section-desc">「戦略・組織・オペレーション」の連携なくして、真の変革は生まれません。<br>KAKUSHINは全領域を一気通貫で支援します。</p>
+        </div>
+        <div class="services__grid">
+          <div class="service-card" data-animate>
+            <div class="service-card__num">01</div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">経営戦略策定</h3>
+              <p class="service-card__subtitle">Strategic Planning</p>
+              <p class="service-card__text">市場環境・競合・自社の強みを徹底分析。中長期ビジョンから実行可能な年次計画まで、オーナーシップを持って策定します。</p>
+              <ul class="service-card__list">
+                <li>事業ポートフォリオ再設計</li>
+                <li>新規事業開発支援</li>
+                <li>M&A・アライアンス戦略</li>
+                <li>グローバル展開戦略</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-card" data-animate>
+            <div class="service-card__num">02</div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">組織変革・人材開発</h3>
+              <p class="service-card__subtitle">Organization & Talent</p>
+              <p class="service-card__text">戦略を実行できる組織を構築します。組織設計から人材評価制度の再構築、次世代リーダー育成まで一貫して支援します。</p>
+              <ul class="service-card__list">
+                <li>組織設計・機能再編</li>
+                <li>人事制度・評価体制刷新</li>
+                <li>リーダーシップ開発プログラム</li>
+                <li>企業文化・エンゲージメント改善</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-card" data-animate>
+            <div class="service-card__num">03</div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">業務改革・DX推進</h3>
+              <p class="service-card__subtitle">Operations & DX</p>
+              <p class="service-card__text">業務プロセスの可視化から、デジタル技術を活用した抜本的な改革まで。ROI視点で優先順位を定め、確実に実行します。</p>
+              <ul class="service-card__list">
+                <li>業務プロセス可視化・最適化</li>
+                <li>DX戦略立案・実行支援</li>
+                <li>システム導入プロジェクト管理</li>
+                <li>データドリブン経営の実装</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="services__flow">
+          <h3 class="services__flow-title">支援の進め方</h3>
+          <div class="flow__steps">
+            <div class="flow-step">
+              <div class="flow-step__circle">1</div>
+              <div class="flow-step__body">
+                <h4>現状診断</h4>
+                <p>経営課題・組織・プロセスの徹底的な現状分析</p>
+              </div>
+            </div>
+            <div class="flow__arrow"></div>
+            <div class="flow-step">
+              <div class="flow-step__circle">2</div>
+              <div class="flow-step__body">
+                <h4>戦略立案</h4>
+                <p>データに基づく変革シナリオと実行計画の策定</p>
+              </div>
+            </div>
+            <div class="flow__arrow"></div>
+            <div class="flow-step">
+              <div class="flow-step__circle">3</div>
+              <div class="flow-step__body">
+                <h4>実行支援</h4>
+                <p>現場に伴走する実装・定着化サポート</p>
+              </div>
+            </div>
+            <div class="flow__arrow"></div>
+            <div class="flow-step">
+              <div class="flow-step__circle">4</div>
+              <div class="flow-step__body">
+                <h4>効果検証</h4>
+                <p>KPIモニタリングと継続的な改善サイクル</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTS ===================== -->
+    <section class="results section" id="results">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Results & Cases</p>
+          <h2 class="section-title">数字が証明する、<br>変革の実績</h2>
+          <p class="section-desc">200社以上の支援で積み上げてきた成果の一部をご紹介します。</p>
+        </div>
+        <div class="results__kpi">
+          <div class="kpi-card" data-count="42">
+            <span class="kpi-card__num"><span class="counter">42</span><small>%</small></span>
+            <span class="kpi-card__label">平均営業利益率改善</span>
+          </div>
+          <div class="kpi-card" data-count="2.3">
+            <span class="kpi-card__num"><span class="counter">2.3</span><small>倍</small></span>
+            <span class="kpi-card__label">平均売上成長率（3年間）</span>
+          </div>
+          <div class="kpi-card" data-count="60">
+            <span class="kpi-card__num"><span class="counter">60</span><small>%</small></span>
+            <span class="kpi-card__label">意思決定スピード向上</span>
+          </div>
+          <div class="kpi-card" data-count="35">
+            <span class="kpi-card__num"><span class="counter">35</span><small>%</small></span>
+            <span class="kpi-card__label">業務工数削減</span>
+          </div>
+        </div>
+        <div class="cases__grid">
+          <div class="case-card" data-animate>
+            <div class="case-card__tag">製造業</div>
+            <h3 class="case-card__title">中堅製造業のDX推進と<br>収益構造改革</h3>
+            <p class="case-card__challenge"><strong>課題：</strong>アナログな生産管理と属人的な営業活動により、コストが高止まり。</p>
+            <div class="case-card__result">
+              <div class="case-result-item">
+                <span class="case-result-item__num">38%</span>
+                <span class="case-result-item__label">製造コスト削減</span>
+              </div>
+              <div class="case-result-item">
+                <span class="case-result-item__num">1.8倍</span>
+                <span class="case-result-item__label">営業生産性向上</span>
+              </div>
+            </div>
+            <p class="case-card__period">支援期間：18ヶ月</p>
+          </div>
+          <div class="case-card" data-animate>
+            <div class="case-card__tag">金融・保険</div>
+            <h3 class="case-card__title">地方銀行の新規事業開発と<br>組織文化変革</h3>
+            <p class="case-card__challenge"><strong>課題：</strong>低金利環境での収益悪化と、保守的な組織文化による新規事業の停滞。</p>
+            <div class="case-card__result">
+              <div class="case-result-item">
+                <span class="case-result-item__num">3件</span>
+                <span class="case-result-item__label">新規事業立ち上げ</span>
+              </div>
+              <div class="case-result-item">
+                <span class="case-result-item__num">22%</span>
+                <span class="case-result-item__label">従業員エンゲージメント向上</span>
+              </div>
+            </div>
+            <p class="case-card__period">支援期間：24ヶ月</p>
+          </div>
+          <div class="case-card" data-animate>
+            <div class="case-card__tag">流通・小売</div>
+            <h3 class="case-card__title">全国チェーンの経営戦略再構築と<br>業態転換</h3>
+            <p class="case-card__challenge"><strong>課題：</strong>EC台頭による既存業態の競争力低下と、店舗網の非効率化。</p>
+            <div class="case-card__result">
+              <div class="case-result-item">
+                <span class="case-result-item__num">55%</span>
+                <span class="case-result-item__label">EC売上比率向上</span>
+              </div>
+              <div class="case-result-item">
+                <span class="case-result-item__num">47%</span>
+                <span class="case-result-item__label">EBITDA改善</span>
+              </div>
+            </div>
+            <p class="case-card__period">支援期間：36ヶ月</p>
+          </div>
+        </div>
+        <div class="testimonials">
+          <h3 class="testimonials__title">お客様の声</h3>
+          <div class="testimonials__grid">
+            <blockquote class="testimonial-card" data-animate>
+              <p class="testimonial-card__text">「戦略立案だけでなく、現場に入り込んで実行まで伴走してくれる姿勢が他社と全く違いました。KAKUSHINなくして今の成長はなかったと断言できます。」</p>
+              <footer class="testimonial-card__footer">
+                <span class="testimonial-card__name">製造業 代表取締役社長</span>
+                <span class="testimonial-card__company">従業員500名規模</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card" data-animate>
+              <p class="testimonial-card__text">「課題の本質を短期間で正確に捉え、実行可能な施策に落とし込む力が際立っています。プロジェクト終了後も自走できる組織になれた点が最大の価値でした。」</p>
+              <footer class="testimonial-card__footer">
+                <span class="testimonial-card__name">金融業 執行役員</span>
+                <span class="testimonial-card__company">売上高300億規模</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq section section--gray" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+        <div class="faq__list">
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>どのような規模・業種の企業が対象ですか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>売上高50億円以上の中堅企業から大手企業まで幅広く対応しております。業種は製造業、金融・保険、流通・小売、情報通信、ヘルスケアなど多岐にわたります。規模や業種よりも「本質的な変革への意志があるか」を重視しています。</p>
+            </div>
+          </div>
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>コンサルティングの費用感を教えてください。</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>プロジェクトの規模・期間・支援内容によって異なります。診断フェーズは月額200万円〜、包括的な変革支援は月額500万円〜が目安です。まずは無料の初回戦略相談で課題をお聞きし、最適なプランをご提案します。</p>
+            </div>
+          </div>
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>プロジェクトの期間はどれくらいですか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>課題の複雑さと目標によって異なりますが、短期の診断プロジェクトで1〜3ヶ月、包括的な変革支援では12〜36ヶ月が一般的です。「成果が出るまで支援する」という方針のもと、期限を柔軟に設定しております。</p>
+            </div>
+          </div>
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>他のコンサルティングファームとの違いは何ですか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>大きく3つあります。①「戦略・組織・オペレーション」を分断せず一気通貫で支援すること、②提言して終わりではなく実行まで現場に伴走すること、③成果にコミットし、KPIを明確に定めてプロジェクトを進めることです。</p>
+            </div>
+          </div>
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>初回相談から契約までの流れを教えてください。</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>①無料初回相談（60分・オンライン可）→②課題ヒアリングと診断→③提案書・見積もりご提示→④契約締結、の流れです。初回相談はNDA締結後に実施し、情報管理を徹底しておりますのでご安心ください。</p>
+            </div>
+          </div>
+          <div class="faq-item" data-animate>
+            <button class="faq-item__q" aria-expanded="false">
+              <span>オンラインでの支援は可能ですか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__a">
+              <p>はい、全国どこでもオンラインで対応可能です。ただし、現場観察や重要会議への参加など、オンサイト対応が効果的な場面では出張対応も行っております（全国対応）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT CTA ===================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__inner">
+          <div class="contact__content">
+            <p class="section-label">Contact</p>
+            <h2 class="contact__title">まず、話してみませんか。</h2>
+            <p class="contact__desc">60分の無料戦略相談では、貴社の現状と課題をお聞きし、変革の方向性をご提案します。費用・契約の義務は一切ありません。</p>
+            <ul class="contact__benefits">
+              <li>完全無料・秘密厳守（NDA締結）</li>
+              <li>経験豊富なシニアコンサルタントが対応</li>
+              <li>オンライン・対面どちらも可能</li>
+              <li>相談後のしつこい営業は一切なし</li>
+            </ul>
+          </div>
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="company">会社名 <span class="required">*</span></label>
+              <input type="text" id="company" name="company" placeholder="株式会社〇〇" required />
+            </div>
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="山田 太郎" required />
+            </div>
+            <div class="form-group">
+              <label for="title">役職</label>
+              <input type="text" id="title" name="title" placeholder="代表取締役社長" />
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="taro.yamada@company.co.jp" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">電話番号</label>
+              <input type="tel" id="phone" name="phone" placeholder="03-1234-5678" />
+            </div>
+            <div class="form-group">
+              <label for="message">相談内容・課題感</label>
+              <textarea id="message" name="message" rows="4" placeholder="現在の課題や相談したい内容をお気軽にご記入ください。"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">無料相談を予約する <span>&rarr;</span></button>
+            <p class="form__note">送信後、1営業日以内に担当者からご連絡いたします。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">KAKUSHIN</p>
+        <p class="footer__tagline">経営の本質から、企業の変革を。</p>
+        <p class="footer__address">〒100-0005 東京都千代田区丸の内1-1-1</p>
+      </div>
+      <nav class="footer__nav">
+        <ul>
+          <li><a href="#pain">課題・ペイン</a></li>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#results">実績・事例</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 KAKUSHIN Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
